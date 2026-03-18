@@ -1,0 +1,11 @@
+## RECSRecommendations Upload File
+## RECS''## RECS'' indicates a Recommendations pre-process header. Please do not remove these lines.
+## RECS
+## RECSUse this file to upload product display information to Recommendations. Each product has its own row.
+## RECSIf the products already exist in Recommendations then changes uploaded here will override the data in Recommendations.
+## RECSentity.id,entity.name,entity.categoryId,entity.message,entity.thumbnailUrl,entity.value,entity.pageUrl,entity.inventory,entity.margin,entity.custom1,entity.custom2,entity.custom3,entity.custom4,entity.custom5,entity.custom6,entity.custom7,entity.custom8,entity.custom9,entity.custom10
+article_101,Diabetes Diet Guide,diabetes,Foods for blood sugar control,/img/diabetes1.jpg,,/learn/diabetes-diet,,,,learning,beginner,2026-03-01,,,,,,,
+article_102,Diabetes Exercise Tips,diabetes,Exercise for diabetes,/img/diabetes2.jpg,,/learn/diabetes-exercise,,,,learning,intermediate,2026-03-02,,,,,,,
+article_201,Thyroid Symptoms Guide,thyroid,Common thyroid symptoms,/img/thyroid1.jpg,,/learn/thyroid-symptoms,,,,learning,beginner,2026-03-03,,,,,,,
+article_202,Thyroid Treatment Options,thyroid,How thyroid is treated,/img/thyroid2.jpg,,/learn/thyroid-treatment,,,,learning,advanced,2026-03-04,,,,,,,
+article_301,Heart Health Basics,heart,Foundations of heart health,/img/heart1.jpg,,/learn/heart-basics,,,,learning,beginner,2026-03-05,,,,,,,
